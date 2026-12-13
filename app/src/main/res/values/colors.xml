@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#FFFFFF</color>
+    <!-- brand top bar: fixed color in BOTH modes; status bar area shares it (white icons) -->
+    <color name="top_bar_bg">#0B57D0</color>
+    <!-- page background: pure white in light mode; values-night overrides with pure black -->
+    <color name="app_window_bg">#FFFFFFFF</color>
+    <!-- top bar title/icon color: white on the fixed brand blue in both modes -->
+    <color name="top_bar_fg">#FFFFFFFF</color>
+    <!-- adaptive app text colors: light mode = black, dark mode = white (values-night) -->
+    <color name="app_text_primary">#FF000000</color>
+    <color name="app_text_secondary">#8A000000</color>
+</resources>

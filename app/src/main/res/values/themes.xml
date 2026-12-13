@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Framework-only theme (no material/appcompat dependency).
+      Theme.DeviceDefault.DayNight = automatic dark mode.
+      windowActionBar=false: DeviceDefault themes create a framework ActionBar by
+      default, which would overlay the custom top bar (observed on device).
+      windowLightStatusBar=false: the top bar is a fixed brand color in BOTH modes,
+      so status-bar icons are always white.
+      windowBackground: pure white (light) / pure black (dark) page background.
+    -->
+    <style name="Theme.CarPlusInjector" parent="android:Theme.DeviceDefault.DayNight">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">@color/app_window_bg</item>
+    </style>
+</resources>

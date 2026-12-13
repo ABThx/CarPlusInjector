@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Car+ 应用解锁</string>
+    <string name="query_hint">搜索应用</string>
+    <string name="xposed_description">解除 OPPO Car+ 投屏第三方应用限制（libxposed / API 102）</string>
+    <string name="hide_icon">隐藏桌面图标</string>
+    <string name="hide_icon_dialog_title">图标已隐藏</string>
+    <string name="hide_icon_dialog_msg">Car+ 应用解锁已从桌面隐藏，Xposed 模块功能不受影响。\n恢复显示：\n1. 打开 LSPosed 管理器 → 本模块 → 设置，进入后关闭此开关；\n2. 本界面再次打开此开关（当前进程内仍可操作）；\n3. adb 执行：pm enable top.workbuddy.carplusinjector/.DeskIcon。</string>
+    <string name="hide_icon_notice">桌面图标显示状态已切换</string>
+    <string name="cd_search">搜索</string>
+    <string name="stop_car_btn">停止Car+</string>
+    <string name="stop_car_dialog_title">停止 Car+</string>
+    <string name="stop_car_dialog_msg">点击将强制停止 Car+（com.oplus.ocar），需要 ROOT 权限。\n再次打开 Car+ 后它会重新加载，已勾选应用的列表变更在此生效。\n此说明仅展示一次。</string>
+</resources>

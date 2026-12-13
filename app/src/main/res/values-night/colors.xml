@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- page background: pure black in dark mode (light mode default lives in values/) -->
+    <color name="app_window_bg">#FF000000</color>
+    <!-- adaptive app text colors: dark mode = white (light mode defaults live in values/) -->
+    <color name="app_text_primary">#FFFFFFFF</color>
+    <color name="app_text_secondary">#B3FFFFFF</color>
+</resources>
