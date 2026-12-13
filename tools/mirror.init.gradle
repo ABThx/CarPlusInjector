@@ -1,0 +1,12 @@
+// 临时 init 脚本：仅本次构建生效，通过 --init-script 传入，不修改项目与全局配置。
+def mirror = { org.gradle.api.artifacts.dsl.RepositoryHandler handler ->
+    handler.maven { url 'https://maven.aliyun.com/repository/google' }
+    handler.maven { url 'https://maven.aliyun.com/repository/central' }
+    handler.maven { url 'https://maven.aliyun.com/repository/gradle-plugin' }
+    handler.maven { url 'https://maven.aliyun.com/repository/public' }
+}
+
+beforeSettings { settings ->
+    mirror(settings.pluginManagement.repositories)
+    mirror(settings.dependencyResolutionManagement.repositories)
+}
