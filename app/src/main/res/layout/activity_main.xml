@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Framework-widgets UI. Top bar is a fixed brand color and extends UNDER the status bar
+  (windowLightStatusBar=false => white status icons); the MainActivity pads it by the
+  status/cutout inset. Page background: pure white / pure black per theme.
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- colored top bar: [title] ... [search icon] | expanded: [magnifier + input] [stop icon] -->
+    <LinearLayout
+        android:id="@+id/top_bar"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@color/top_bar_bg"
+        android:paddingStart="8dp"
+        android:paddingEnd="4dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/header_title"
+            android:text="@string/app_name"
+            android:textColor="@color/top_bar_fg"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <View
+            android:id="@+id/top_bar_spacer"
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <ImageButton
+            android:id="@+id/search_icon_button"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:src="@android:drawable/ic_menu_search"
+            android:tint="@color/top_bar_fg"
+            android:contentDescription="@string/cd_search"
+            android:layout_width="48dp"
+            android:layout_height="48dp" />
+
+        <TextView
+            android:id="@+id/stop_button"
+            android:text="@string/stop_car_btn"
+            android:textColor="@color/top_bar_fg"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp" />
+
+        <!-- custom search bar (expanded mode): magnifier at the FAR LEFT, rest of the bar is the input -->
+        <LinearLayout
+            android:id="@+id/search_bar"
+            android:visibility="gone"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1">
+
+            <ImageView
+                android:id="@+id/search_mag_icon"
+                android:src="@android:drawable/ic_menu_search"
+                android:tint="@color/top_bar_fg"
+                android:contentDescription="@string/cd_search"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:padding="8dp" />
+
+            <EditText
+                android:id="@+id/search_input"
+                android:background="@null"
+                android:hint="@string/query_hint"
+                android:textColor="#FFFFFFFF"
+                android:textColorHint="#B3FFFFFF"
+                android:textSize="14sp"
+                android:imeOptions="actionSearch"
+                android:inputType="text"
+                android:maxLines="1"
+                android:singleLine="true"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- settings rows -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/hide_icon_label"
+            android:text="@string/hide_icon"
+            android:textColor="@color/app_text_primary"
+            android:textSize="15sp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1" />
+
+        <Switch
+            android:id="@+id/hide_icon_switch"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/swipe_container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <ListView
+            android:id="@+id/list_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingTop="4dp" />
+
+        <ProgressBar
+            android:id="@+id/refresh_indicator"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top|center_horizontal"
+            android:layout_marginTop="8dp" />
+    </FrameLayout>
+</LinearLayout>
